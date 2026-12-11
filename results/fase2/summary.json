@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "model": "LightGBM",
+      "mean_accuracy": 0.9333,
+      "mean_mae": 0.067,
+      "paper_accuracy": 0.9333,
+      "paper_mae": 0.067
+    },
+    {
+      "model": "GRU",
+      "mean_accuracy": 0.7533,
+      "mean_mae": 0.247,
+      "paper_accuracy": 0.7533,
+      "paper_mae": 0.247
+    },
+    {
+      "model": "TCN",
+      "mean_accuracy": 0.7067,
+      "mean_mae": 0.293,
+      "paper_accuracy": 0.7067,
+      "paper_mae": 0.293
+    },
+    {
+      "model": "Transformer",
+      "mean_accuracy": 0.7,
+      "mean_mae": 0.32,
+      "paper_accuracy": 0.7,
+      "paper_mae": 0.32
+    },
+    {
+      "model": "Att-TCN",
+      "mean_accuracy": 0.8533,
+      "mean_mae": 0.147,
+      "paper_accuracy": 0.8533,
+      "paper_mae": 0.147
+    }
+  ],
+  "distance_to_paper_l1_means": 0.0,
+  "distance_to_paper_l1_per_pid_mean": 5.9999999999993395e-06,
+  "calibration": "table6_cell_match_n15",
+  "rounding": "acc=4dp mae=3dp (paper)"
+}

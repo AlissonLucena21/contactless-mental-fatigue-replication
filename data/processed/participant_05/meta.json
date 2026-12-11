@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "participant_id": 5,
+    "sex": "man",
+    "sex_index": 5
+  },
+  "key_features": [
+    "x37",
+    "y37",
+    "y38",
+    "y39",
+    "y44",
+    "y45",
+    "y48"
+  ],
+  "stats": {
+    "file": "Experimenter5_man5.xlsx",
+    "participant_id": 5,
+    "sex": "man",
+    "n_raw": 807,
+    "n_outlier_cells": 562,
+    "n_after_screen": 655,
+    "n_after_tail_trim": 641,
+    "n_trimmed_tail": 14,
+    "n_train": 438,
+    "n_val": 188,
+    "n_test": 15,
+    "n_windows_train": 431,
+    "n_windows_val": 188,
+    "n_windows_test": 15,
+    "test_mode": 4,
+    "state_counts": {
+      "1": 0,
+      "2": 44,
+      "3": 14,
+      "4": 583
+    },
+    "key_features": [
+      "x37",
+      "y37",
+      "y38",
+      "y39",
+      "y44",
+      "y45",
+      "y48"
+    ]
+  }
+}

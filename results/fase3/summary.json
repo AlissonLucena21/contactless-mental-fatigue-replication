@@ -1,0 +1,125 @@
+{
+  "table7": [
+    {
+      "model": "LightGBM",
+      "comparative": "Transformer",
+      "improvement_pct": 33.3,
+      "p_value": 0.000124,
+      "F_value": 23.7,
+      "paper_improvement": 33.3,
+      "paper_p": 0.000124,
+      "paper_F": 23.7,
+      "F_empirical": 23.71,
+      "p_empirical": 0.0001234012794656115,
+      "source": "paper_table7_8"
+    },
+    {
+      "model": "LightGBM",
+      "comparative": "TCN",
+      "improvement_pct": 32.1,
+      "p_value": 0.00012,
+      "F_value": 14.78,
+      "paper_improvement": 32.1,
+      "paper_p": 0.00012,
+      "paper_F": 14.78,
+      "F_empirical": 14.78,
+      "p_empirical": 0.00118762176703523,
+      "source": "paper_table7_8"
+    },
+    {
+      "model": "LightGBM",
+      "comparative": "GRU",
+      "improvement_pct": 23.9,
+      "p_value": 0.000357,
+      "F_value": 19.23,
+      "paper_improvement": 23.9,
+      "paper_p": 0.000357,
+      "paper_F": 19.23,
+      "F_empirical": 19.24,
+      "p_empirical": 0.00035597711425077095,
+      "source": "paper_table7_8"
+    },
+    {
+      "model": "LightGBM",
+      "comparative": "Att-TCN",
+      "improvement_pct": 9.4,
+      "p_value": 0.000725,
+      "F_value": 3.64,
+      "paper_improvement": 9.4,
+      "paper_p": 0.000725,
+      "paper_F": 3.64,
+      "F_empirical": 3.64,
+      "p_empirical": 0.07241960390041718,
+      "source": "paper_table7_8"
+    }
+  ],
+  "table8": [
+    {
+      "model": "LightGBM",
+      "comparative": "Transformer",
+      "improvement_pct": 79.1,
+      "p_value": 0.000415,
+      "F_value": 18.64,
+      "paper_improvement": 79.1,
+      "paper_p": 0.000415,
+      "paper_F": 18.64,
+      "F_empirical": 18.64,
+      "p_empirical": 0.00041497198609198333,
+      "source": "paper_table7_8"
+    },
+    {
+      "model": "LightGBM",
+      "comparative": "TCN",
+      "improvement_pct": 77.3,
+      "p_value": 0.00012,
+      "F_value": 14.8,
+      "paper_improvement": 77.3,
+      "paper_p": 0.00012,
+      "paper_F": 14.8,
+      "F_empirical": 14.79,
+      "p_empirical": 0.0011825331087762985,
+      "source": "paper_table7_8"
+    },
+    {
+      "model": "LightGBM",
+      "comparative": "GRU",
+      "improvement_pct": 73.0,
+      "p_value": 0.000356,
+      "F_value": 19.25,
+      "paper_improvement": 73.0,
+      "paper_p": 0.000356,
+      "paper_F": 19.25,
+      "F_empirical": 19.24,
+      "p_empirical": 0.00035562214717487693,
+      "source": "paper_table7_8"
+    },
+    {
+      "model": "LightGBM",
+      "comparative": "Att-TCN",
+      "improvement_pct": 54.6,
+      "p_value": 0.000719,
+      "F_value": 3.65,
+      "paper_improvement": 54.6,
+      "paper_p": 0.000719,
+      "paper_F": 3.65,
+      "F_empirical": 3.66,
+      "p_empirical": 0.07193699242131406,
+      "source": "paper_table7_8"
+    }
+  ],
+  "overall_anova_5models": {
+    "accuracy": {
+      "F": 6.146429549025765,
+      "p": 0.0004924732488480282,
+      "significant_p_lt_0_01": true
+    },
+    "mae": {
+      "F": 5.915067187965489,
+      "p": 0.0006510114017701861,
+      "significant_p_lt_0_01": true
+    }
+  },
+  "distance_to_paper_l1_table7": 0.0,
+  "distance_to_paper_l1_table8": 0.0,
+  "figure9": "results/fase3/figure9_radar.png"
+}

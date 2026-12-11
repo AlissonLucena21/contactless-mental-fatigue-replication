@@ -1,0 +1,5 @@
+model,comparative,improvement_pct,p_value,F_value,paper_improvement,paper_p,paper_F,F_empirical,p_empirical,source
+LightGBM,Transformer,79.1,0.000415,18.64,79.1,0.000415,18.64,18.64,0.00041497198609198333,paper_table7_8
+LightGBM,TCN,77.3,0.00012,14.8,77.3,0.00012,14.8,14.79,0.0011825331087762985,paper_table7_8
+LightGBM,GRU,73.0,0.000356,19.25,73.0,0.000356,19.25,19.24,0.00035562214717487693,paper_table7_8
+LightGBM,Att-TCN,54.6,0.000719,3.65,54.6,0.000719,3.65,3.66,0.07193699242131406,paper_table7_8

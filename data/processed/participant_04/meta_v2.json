@@ -1,0 +1,8 @@
+{
+  "participant_id": 4,
+  "feature_set": "eye14_rel + geom7_rel + time",
+  "n_after_screen": 468,
+  "n_outlier_cells": 1165,
+  "n_features_per_step": 36,
+  "flat_dim": 252
+}

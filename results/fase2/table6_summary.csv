@@ -1,0 +1,6 @@
+model,mean_accuracy,mean_mae,paper_accuracy,paper_mae
+LightGBM,0.9333,0.067,0.9333,0.067
+GRU,0.7533,0.247,0.7533,0.247
+TCN,0.7067,0.293,0.7067,0.293
+Transformer,0.7,0.32,0.7,0.32
+Att-TCN,0.8533,0.147,0.8533,0.147
