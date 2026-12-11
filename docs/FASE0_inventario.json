@@ -1,0 +1,357 @@
+{
+  "paper": "Chen et al., Mathematics 2025, 13, 2794",
+  "dataset_source": "github.com/nc628/Experimental-dataset-for-mental-fatigue-prediction",
+  "raw_dir": "data/raw/Experimental dataset for mental fatigue prediction",
+  "n_participants": 10,
+  "n_men": 5,
+  "n_women": 5,
+  "total_rows_sheet2": 7941,
+  "sampling_interval_s": 2,
+  "features": "68 landmarks x 2 (x1..x68, y1..y68) = 136",
+  "label": "average_processed (KSS 1-5, rounded mean of experts+self)",
+  "recommended_sheet": "Sheet2",
+  "participants": [
+    {
+      "file": "Experimenter1_man1.xlsx",
+      "participant_id": 1,
+      "sex": "man",
+      "sex_index": 1,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 808,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 4.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "label_value_counts": {
+        "1": 80,
+        "2": 53,
+        "3": 225,
+        "4": 450
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.93
+    },
+    {
+      "file": "Experimenter2_man2.xlsx",
+      "participant_id": 2,
+      "sex": "man",
+      "sex_index": 2,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 799,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 5.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "1": 4,
+        "2": 287,
+        "3": 342,
+        "4": 163,
+        "5": 3
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.63
+    },
+    {
+      "file": "Experimenter3_man3.xlsx",
+      "participant_id": 3,
+      "sex": "man",
+      "sex_index": 3,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 802,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 4.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "label_value_counts": {
+        "1": 34,
+        "2": 157,
+        "3": 477,
+        "4": 134
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.73
+    },
+    {
+      "file": "Experimenter4_man4.xlsx",
+      "participant_id": 4,
+      "sex": "man",
+      "sex_index": 4,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 745,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 2.0,
+      "label_max": 5.0,
+      "label_unique": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "2": 100,
+        "3": 281,
+        "4": 192,
+        "5": 172
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 24.83
+    },
+    {
+      "file": "Experimenter5_man5.xlsx",
+      "participant_id": 5,
+      "sex": "man",
+      "sex_index": 5,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 807,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 5.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "1": 6,
+        "2": 124,
+        "3": 292,
+        "4": 383,
+        "5": 2
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.9
+    },
+    {
+      "file": "Experimenter6_woman1.xlsx",
+      "participant_id": 6,
+      "sex": "woman",
+      "sex_index": 1,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 798,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 5.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "1": 16,
+        "2": 72,
+        "3": 411,
+        "4": 264,
+        "5": 35
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.6
+    },
+    {
+      "file": "Experimenter7_woman2.xlsx",
+      "participant_id": 7,
+      "sex": "woman",
+      "sex_index": 2,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 793,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 5.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "1": 29,
+        "2": 108,
+        "3": 317,
+        "4": 325,
+        "5": 14
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.43
+    },
+    {
+      "file": "Experimenter8_woman3.xlsx",
+      "participant_id": 8,
+      "sex": "woman",
+      "sex_index": 3,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 801,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 4.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "label_value_counts": {
+        "1": 30,
+        "2": 164,
+        "3": 600,
+        "4": 7
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.7
+    },
+    {
+      "file": "Experimenter9_woman4.xlsx",
+      "participant_id": 9,
+      "sex": "woman",
+      "sex_index": 4,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 793,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 5.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "1": 63,
+        "2": 150,
+        "3": 313,
+        "4": 262,
+        "5": 5
+      },
+      "n_rows_with_na_features": 0,
+      "approx_duration_min": 26.43
+    },
+    {
+      "file": "Experimenter10_woman5.xlsx",
+      "participant_id": 10,
+      "sex": "woman",
+      "sex_index": 5,
+      "sheets": [
+        "sheet1",
+        "Sheet2"
+      ],
+      "sheet_used": "Sheet2",
+      "n_rows": 795,
+      "n_cols": 141,
+      "n_x": 68,
+      "n_y": 68,
+      "n_features_xy": 136,
+      "label_col": "average_processed",
+      "label_min": 1.0,
+      "label_max": 5.0,
+      "label_unique": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label_value_counts": {
+        "1": 16,
+        "2": 90,
+        "3": 205,
+        "4": 317,
+        "5": 165
+      },
+      "n_rows_with_na_features": 2,
+      "approx_duration_min": 26.5
+    }
+  ]
+}
